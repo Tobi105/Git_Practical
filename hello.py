@@ -1,2 +1,3 @@
-print("Hello, Git and GitHub!")
-print("Done by Meet Rana")
+print("Hello, GitHub!")
+print("My name is Meet Rana.")
+print("This is my Git Practical.")
